@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T04:40:20.255790+09:00",
-  "updated_at_display": "2026-11-29 04:40 JST",
+  "updated_at": "2026-11-29T05:40:20.711189+09:00",
+  "updated_at_display": "2026-11-29 05:40 JST",
   "ios": [
     {
       "rank": 1,
@@ -966,26 +966,36 @@
     },
     {
       "rank": 47,
-      "title": "フードスター（Foodstars）:マージ & クック",
-      "app_id": "com.merge.game.foodstars",
-      "bundle_id": "com.merge.game.foodstars",
-      "developer": "Happibits Game",
-      "icon": "https://play-lh.googleusercontent.com/y0kOATNKVF67UuEBd6CbSczEm9VugaSiWgz0uGyPBBH6OfYRgFVUM0x2W7vj-fTWcGfpIz5tolxsOX5c3e0hJg",
+      "title": "麻雀ブラスト (Mahjong Blast)",
+      "app_id": "com.nebula.mahjongtile",
+      "bundle_id": "com.nebula.mahjongtile",
+      "developer": "Nebula  Studio",
+      "icon": "https://play-lh.googleusercontent.com/lamvwfGw4eEjWFFfcL19XAwFpCKZJjdCBNBs0DFnsOwhBAsK9X738lDrDFqosGp7CLinvREDBdhJyQdmot6KbQ",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.merge.game.foodstars&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.nebula.mahjongtile&hl=ja&gl=jp"
     },
     {
       "rank": 48,
-      "title": "グリルソート - Food、焼き肉、マッチ",
-      "app_id": "grill.sort.food.games.match.puzzle",
-      "bundle_id": "grill.sort.food.games.match.puzzle",
-      "developer": "Gloryway Puzzle",
-      "icon": "https://play-lh.googleusercontent.com/tl4zGt7eh3RIjMlQgPoqIYuhAmUlbupGq2Y3Lb4dJnYpGNKJ7KxUTN1RLej6vLWVUI8F3Za_0lUDcM0DAbe_gw",
+      "title": "学園アイドルマスター",
+      "app_id": "com.bandainamcoent.idolmaster_gakuen",
+      "bundle_id": "com.bandainamcoent.idolmaster_gakuen",
+      "developer": "Bandai Namco Entertainment Inc.",
+      "icon": "https://play-lh.googleusercontent.com/ch_SGwCMoLElrzColmSthRPYxzv608YoyBx4tXY3ciM8Bg4fLxKhRHdeoqPSbygFruy62D9p5EdGAwLW8KGTfwI",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=grill.sort.food.games.match.puzzle&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.idolmaster_gakuen&hl=ja&gl=jp"
     },
     {
       "rank": 49,
+      "title": "ブロックパズル",
+      "app_id": "blockpuzzle.new1010.jewelgames.puzzlegames",
+      "bundle_id": "blockpuzzle.new1010.jewelgames.puzzlegames",
+      "developer": "Block Puzzle Jewel Games",
+      "icon": "https://play-lh.googleusercontent.com/cKuZBcryC1TKSKqTZjIOrbU7Us2nlClzRyhzfgAGIDLfwupCsgnf3mPrG62A6jR4AjCeudhvGmBcDOQXH5St",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=blockpuzzle.new1010.jewelgames.puzzlegames&hl=ja&gl=jp"
+    },
+    {
+      "rank": 50,
       "title": "モンスターハンターアウトランダーズ",
       "app_id": "com.tencent.mhadv",
       "bundle_id": "com.tencent.mhadv",
@@ -993,16 +1003,6 @@
       "icon": "https://play-lh.googleusercontent.com/B4uYewhDjtnfuwQShUr2EMiptP5GlTOFk6tlWtVMXucGz9GBWboePEzEVVHm_lM16BZLIpi9cRbhZikcrxjmQQ",
       "platform": "android",
       "store_url": "https://play.google.com/store/apps/details?id=com.tencent.mhadv&hl=ja&gl=jp"
-    },
-    {
-      "rank": 50,
-      "title": "ディズニー スパークリンク・スターズ",
-      "app_id": "com.colyinc.sparklinkstars",
-      "bundle_id": "com.colyinc.sparklinkstars",
-      "developer": "coly Inc.",
-      "icon": "https://play-lh.googleusercontent.com/LDqem1t0tn__NKd54Y44cdP_vqh-sKBdnaAvSSNPKHOjgVspk5-qhXVkatBX5KqEfnC4Krpkm15HQEl2rlcS7Q",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.colyinc.sparklinkstars&hl=ja&gl=jp"
     }
   ],
   "meta": {
