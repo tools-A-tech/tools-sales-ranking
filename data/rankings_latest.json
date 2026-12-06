@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T11:40:21.020483+09:00",
-  "updated_at_display": "2026-12-06 11:40 JST",
+  "updated_at": "2026-12-06T12:40:20.469042+09:00",
+  "updated_at_display": "2026-12-06 12:40 JST",
   "ios": [
     {
       "rank": 1,
@@ -966,16 +966,6 @@
     },
     {
       "rank": 47,
-      "title": "Colony Flow",
-      "app_id": "com.abi.colony.flow",
-      "bundle_id": "com.abi.colony.flow",
-      "developer": "ABI GAMES PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/76A74919s_wM-xkrtjwbdvDt7gu1jSHfqXd_9-x3BZcb6W9iqJRT2li2h59nRnCUOZJ6iXmo26QGa5O5yTUzq48",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.abi.colony.flow&hl=ja&gl=jp"
-    },
-    {
-      "rank": 48,
       "title": "花マッチ - Blossom Sort · 3 マッチパズル",
       "app_id": "color.match.line.connect.brain.puzzle",
       "bundle_id": "color.match.line.connect.brain.puzzle",
@@ -985,24 +975,34 @@
       "store_url": "https://play.google.com/store/apps/details?id=color.match.line.connect.brain.puzzle&hl=ja&gl=jp"
     },
     {
-      "rank": 49,
-      "title": "隠されたアイテム探し-アイテムを見つけよう！",
-      "app_id": "com.yolo.hiddenobjects",
-      "bundle_id": "com.yolo.hiddenobjects",
-      "developer": "Yolo Game Studios",
-      "icon": "https://play-lh.googleusercontent.com/two3rmQEfA-qxEZjoFKIbJOA2mvi6WnaWHf9YijXE_vyduifRfBCtgt6bFfC6PKruG-YR-vV1FWIUd98m60meA",
+      "rank": 48,
+      "title": "妖怪ウォッチ ぷにぷに",
+      "app_id": "com.Level5.YWP",
+      "bundle_id": "com.Level5.YWP",
+      "developer": "LEVEL-5 Inc.",
+      "icon": "https://play-lh.googleusercontent.com/XbbtNB4lVzTNicVVHmYb8isTHTYclq_ewNuy4taawxAx6aENoMuSeK1hb_HETSRhpIgQIstZjSsiXzm0PCjDJg",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.yolo.hiddenobjects&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.Level5.YWP&hl=ja&gl=jp"
+    },
+    {
+      "rank": 49,
+      "title": "パズル動物園（Zoo Match）",
+      "app_id": "linkdesks.zoomatch",
+      "bundle_id": "linkdesks.zoomatch",
+      "developer": "LinkDesks Daily Puzzle",
+      "icon": "https://play-lh.googleusercontent.com/dPn84eXZ3K_GuMxJwpPPdgi5y_kdb1HHRI0lzGkWJpv7q0Z9Vet4pLM7TVsxJ-JIkGpEluH3Py34nJ8upCSogA",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=linkdesks.zoomatch&hl=ja&gl=jp"
     },
     {
       "rank": 50,
-      "title": "ブロックブラスト (Block Blast)",
-      "app_id": "com.block.juggle",
-      "bundle_id": "com.block.juggle",
-      "developer": "HungryStudio",
-      "icon": "https://play-lh.googleusercontent.com/5FLR-EBlfNvoV9ydZkOMDqRF10nV64XcKdZzW_oQzmz2e8Me9PS5Zncnvviki0J3XumjO2a_lg6_IdwOqwnV",
+      "title": "Tile Family® - パズルゲーム",
+      "app_id": "com.tile.match.blockpuzzle",
+      "bundle_id": "com.tile.match.blockpuzzle",
+      "developer": "Playflux",
+      "icon": "https://play-lh.googleusercontent.com/hRblqV5gocowfJGYPu7IFPA-z3eoyNio0ozmFAbEm7QpQDp44ECp2c7igKEFcjfkPr5oouTQBFZufZJQUY-YNfM",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.block.juggle&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.tile.match.blockpuzzle&hl=ja&gl=jp"
     }
   ],
   "meta": {
