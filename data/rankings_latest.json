@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T11:54:31.002999+09:00",
-  "updated_at_display": "2026-12-10 11:54 JST",
+  "updated_at": "2026-12-10T12:54:31.258707+09:00",
+  "updated_at_display": "2026-12-10 12:54 JST",
   "ios": [
     {
       "rank": 1,
@@ -670,7 +670,7 @@
       "app_id": "jp.co.drecom.dabimas",
       "bundle_id": "jp.co.drecom.dabimas",
       "developer": "株式会社ドリコム",
-      "icon": "https://play-lh.googleusercontent.com/uiDnsDKNDB8UzwXLvLvHnv_ufK5JpaFxEK53cERx0xnIlSNq7M1pd_p8I0UPvsIqrYj4CBHVd6lOQJwBBUFr_9Q",
+      "icon": "https://play-lh.googleusercontent.com/yS8S6V3-ss0yBeLJO-KCXuAn8ik7YdoZyAdkB-uOpPBWmpJ33Jr7KjHg6eAVL37Hk6fzlqDeJaYiZ_qL96HIuw",
       "platform": "android",
       "store_url": "https://play.google.com/store/apps/details?id=jp.co.drecom.dabimas&hl=ja&gl=jp"
     },
@@ -966,16 +966,6 @@
     },
     {
       "rank": 47,
-      "title": "キャンディークラッシュ (Candy Crush Saga)",
-      "app_id": "com.king.candycrushsaga",
-      "bundle_id": "com.king.candycrushsaga",
-      "developer": "King",
-      "icon": "https://play-lh.googleusercontent.com/JvMhIxuwArVmcMReJQB8PIEB1MIQNMGf9j5i914JtkBrHrA55K-nMUIVlYCa7SXAdHtzLtsycEo6NpXeHFxLwvI",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=ja&gl=jp"
-    },
-    {
-      "rank": 48,
       "title": "にゃんこ大戦争",
       "app_id": "jp.co.ponos.battlecats",
       "bundle_id": "jp.co.ponos.battlecats",
@@ -985,24 +975,34 @@
       "store_url": "https://play.google.com/store/apps/details?id=jp.co.ponos.battlecats&hl=ja&gl=jp"
     },
     {
-      "rank": 49,
-      "title": "城とドラゴン - アニメ『鬼滅の刃』 コラボ開催中",
-      "app_id": "jp.co.asobism_castleanddragon",
-      "bundle_id": "jp.co.asobism_castleanddragon",
-      "developer": "asobism",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZTLZAivEt2wNLtg5fvqvl91ypaoLXHHv-b_M2MbYQZN5rBX4fKWVH9TkJU9SUoqOot7lzuasM-BtQb6Eydh3ZQ-v9FGA",
+      "rank": 48,
+      "title": "勝利の女神：NIKKE",
+      "app_id": "com.proximabeta.nikke",
+      "bundle_id": "com.proximabeta.nikke",
+      "developer": "Level Infinite",
+      "icon": "https://play-lh.googleusercontent.com/JK5mejs0bVT_9613gCxNfCjRw_m3JiQ4wC8B8Kt471yu7ThFQazVkCLTfPZ81hnenft7ilaE-qSwVGpQT6sEFcY",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=jp.co.asobism_castleanddragon&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.proximabeta.nikke&hl=ja&gl=jp"
+    },
+    {
+      "rank": 49,
+      "title": "ブロックブラスト (Block Blast)",
+      "app_id": "com.block.juggle",
+      "bundle_id": "com.block.juggle",
+      "developer": "HungryStudio",
+      "icon": "https://play-lh.googleusercontent.com/5FLR-EBlfNvoV9ydZkOMDqRF10nV64XcKdZzW_oQzmz2e8Me9PS5Zncnvviki0J3XumjO2a_lg6_IdwOqwnV",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.block.juggle&hl=ja&gl=jp"
     },
     {
       "rank": 50,
-      "title": "ブロスタ",
-      "app_id": "com.supercell.brawlstars",
-      "bundle_id": "com.supercell.brawlstars",
-      "developer": "Supercell",
-      "icon": "https://play-lh.googleusercontent.com/c0hXyphuxh-gpnhSJGZV1I0IpWbq9IdEc1pautS7SmHlXNBrCff7bMqK-u63pJdfP3KJoxamG7W1dRMKr7ZzWKs",
+      "title": "ホロライブ麻雀 -ホロじゃん-",
+      "app_id": "com.aiming.hololive.mahjong",
+      "bundle_id": "com.aiming.hololive.mahjong",
+      "developer": "Aiming Inc.",
+      "icon": "https://play-lh.googleusercontent.com/TrTUM1jpJ4yvjEzYHby_lyJtNB_uK0Dm99jsHdm44cXgAp-6lVCt1slAdPhI0rDIqfjSXM2HdaMuI0tlXIUI",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.aiming.hololive.mahjong&hl=ja&gl=jp"
     }
   ],
   "meta": {
