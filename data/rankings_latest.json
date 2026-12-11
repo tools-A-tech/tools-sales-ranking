@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T16:54:31.241600+09:00",
-  "updated_at_display": "2026-12-11 16:54 JST",
+  "updated_at": "2026-12-11T17:54:32.126098+09:00",
+  "updated_at_display": "2026-12-11 17:54 JST",
   "ios": [
     {
       "rank": 1,
@@ -238,7 +238,7 @@
       "app_id": "1312031248",
       "bundle_id": "com.netease.ko",
       "developer": "NetEase Games",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/00/14/8b001416-3c3c-3974-c534-1c381b316dd4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/8b/2c/598b2c8f-bfac-8894-499b-422523e2b7c0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
       "platform": "ios",
       "store_url": "https://apps.apple.com/jp/app/id1312031248"
     },
@@ -776,6 +776,16 @@
     },
     {
       "rank": 28,
+      "title": "生活習慣が身に付く！幼児向け知育ゲーム２歳３歳４歳５歳",
+      "app_id": "com.sinyee.babybus.selfcare",
+      "bundle_id": "com.sinyee.babybus.selfcare",
+      "developer": "BabyBus",
+      "icon": "https://play-lh.googleusercontent.com/83-rnapDyS-6bXV0jlBXhQDNhgYW3nPSHd_KwXDF-LfT9ce4qnvGizmZ1DEDfVGleWNg9cAcTz3YF8YtZfa_SQ",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.selfcare&hl=ja&gl=jp"
+    },
+    {
+      "rank": 29,
       "title": "Subway Surfers",
       "app_id": "com.kiloo.subwaysurf",
       "bundle_id": "com.kiloo.subwaysurf",
@@ -783,16 +793,6 @@
       "icon": "https://play-lh.googleusercontent.com/-DbqO1c0wNGdHFHGpHBeKqTGlVSyeMGCXv3n_ZSpDRSJUZZPMI1_XjcJEEmgllezYtLI7QdkC-gt6mhgbxsD",
       "platform": "android",
       "store_url": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf&hl=ja&gl=jp"
-    },
-    {
-      "rank": 29,
-      "title": "eFootball™",
-      "app_id": "jp.konami.pesam",
-      "bundle_id": "jp.konami.pesam",
-      "developer": "KONAMI",
-      "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=jp.konami.pesam&hl=ja&gl=jp"
     },
     {
       "rank": 30,
@@ -976,33 +976,33 @@
     },
     {
       "rank": 48,
-      "title": "ナンプレ - ロジックパズルゲーム",
-      "app_id": "com.easybrain.sudoku.android",
-      "bundle_id": "com.easybrain.sudoku.android",
-      "developer": "Easybrain",
-      "icon": "https://play-lh.googleusercontent.com/8fEAh2dDpBBfcxPgj4s_iW7KEr46z1ppppPi3RHtdGcQay7a4K72mPXX5xyNDNI7C5tM0jS3wW4E5Q97uhN5rQ",
+      "title": "キャンディークラッシュ (Candy Crush Saga)",
+      "app_id": "com.king.candycrushsaga",
+      "bundle_id": "com.king.candycrushsaga",
+      "developer": "King",
+      "icon": "https://play-lh.googleusercontent.com/JvMhIxuwArVmcMReJQB8PIEB1MIQNMGf9j5i914JtkBrHrA55K-nMUIVlYCa7SXAdHtzLtsycEo6NpXeHFxLwvI",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.easybrain.sudoku.android&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=ja&gl=jp"
     },
     {
       "rank": 49,
-      "title": "Minecraft: クラフト、創造、サバイバル​",
-      "app_id": "com.mojang.minecraftpe",
-      "bundle_id": "com.mojang.minecraftpe",
-      "developer": "Mojang",
-      "icon": "https://play-lh.googleusercontent.com/tI4StRSPVhpGJH5R013naszLUawOjao1ya8FvyaNO7XY_cJFHFqo1EFaEJv_7zz3rRJ5lEpLiw14ZqQLCOYc",
+      "title": "トゥーンブラスト (Toon Blast)",
+      "app_id": "net.peakgames.toonblast",
+      "bundle_id": "net.peakgames.toonblast",
+      "developer": "Peak",
+      "icon": "https://play-lh.googleusercontent.com/j3O3Pyk08XAv4iA4p-Irerfos8g-tLxQ3r42zlScMRsjjgnyQGeE1mqcH3aSY9wA2k6l8fBqpqEaIQfIG2gLLQ",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&hl=ja&gl=jp"
     },
     {
       "rank": 50,
-      "title": "花マッチ - Blossom Sort · 3 マッチパズル",
-      "app_id": "color.match.line.connect.brain.puzzle",
-      "bundle_id": "color.match.line.connect.brain.puzzle",
-      "developer": "Gloryway Puzzle",
-      "icon": "https://play-lh.googleusercontent.com/RenYfJFHcPuSDNR5rnSK_cMAyJlVx1jVLYmpHtflin33hEXG_8C4fHnGrtvL-aTNcpzV5K7DK6WE0LCPR9I1bA",
+      "title": "マージクッキング テーマレストラン",
+      "app_id": "com.merge.cooking.theme.restaurant.food",
+      "bundle_id": "com.merge.cooking.theme.restaurant.food",
+      "developer": "Happibits Game",
+      "icon": "https://play-lh.googleusercontent.com/zjnfmMcAvvuorHxErsU4Hw86cEiHaeyu8YjURhpKCE1EXIHI4dL3pbpyC98-3dbmtFPB5Z6dIZ9cofjGrgDD6g",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=color.match.line.connect.brain.puzzle&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.merge.cooking.theme.restaurant.food&hl=ja&gl=jp"
     }
   ],
   "meta": {
