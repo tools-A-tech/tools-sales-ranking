@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T05:43:57.453224+09:00",
-  "updated_at_display": "2026-12-23 05:43 JST",
+  "updated_at": "2026-12-23T06:43:56.024496+09:00",
+  "updated_at_display": "2026-12-23 06:43 JST",
   "ios": [
     {
       "rank": 1,
@@ -706,36 +706,6 @@
     },
     {
       "rank": 21,
-      "title": "エバーテイル",
-      "app_id": "com.zigzagame.evertale",
-      "bundle_id": "com.zigzagame.evertale",
-      "developer": "ZigZaGame Inc.",
-      "icon": "https://play-lh.googleusercontent.com/9nZjArhTESER-BINXd2CcC8U3PJt4zLBvxSFREu_qA-SBx-V-HmdpCQ6XpNlg5PE41uuwbskSxuPAmAXApdWsA",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.zigzagame.evertale&hl=ja&gl=jp"
-    },
-    {
-      "rank": 22,
-      "title": "Ludo Go! - ルドーボードゲーム",
-      "app_id": "com.easybrain.ludo.board.games",
-      "bundle_id": "com.easybrain.ludo.board.games",
-      "developer": "Easybrain",
-      "icon": "https://play-lh.googleusercontent.com/jeI55qFK3IjtLyt6okMfh0fN2QoG8FzXGex6aavr3ccN-7R-4EsQ2tY7DRIkGDOFZDDb3duMmqWgqWSbxT03cKE",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.easybrain.ludo.board.games&hl=ja&gl=jp"
-    },
-    {
-      "rank": 23,
-      "title": "原神",
-      "app_id": "com.miHoYo.GenshinImpact",
-      "bundle_id": "com.miHoYo.GenshinImpact",
-      "developer": "COGNOSPHERE PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/YQqyKaXX-63krqsfIzUEJWUWLINxcb5tbS6QVySdxbS7eZV7YB2dUjUvX27xA0TIGtfxQ5v-tQjwlT5tTB-O",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=ja&gl=jp"
-    },
-    {
-      "rank": 24,
       "title": "プロテニス対戦：マルチプレイヤーゲーム",
       "app_id": "com.tfgco.games.sports.free.tennis.clash",
       "bundle_id": "com.tfgco.games.sports.free.tennis.clash",
@@ -745,7 +715,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.tfgco.games.sports.free.tennis.clash&hl=ja&gl=jp"
     },
     {
-      "rank": 25,
+      "rank": 22,
       "title": "魔法のタイルズ3 - ピアノ曲 & ゲーム",
       "app_id": "com.youmusic.magictiles",
       "bundle_id": "com.youmusic.magictiles",
@@ -755,7 +725,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.youmusic.magictiles&hl=ja&gl=jp"
     },
     {
-      "rank": 26,
+      "rank": 23,
       "title": "Roblox (ロブロックス)",
       "app_id": "com.roblox.client",
       "bundle_id": "com.roblox.client",
@@ -765,7 +735,27 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=ja&gl=jp"
     },
     {
-      "rank": 27,
+      "rank": 24,
+      "title": "Ludo Go! - ルドーボードゲーム",
+      "app_id": "com.easybrain.ludo.board.games",
+      "bundle_id": "com.easybrain.ludo.board.games",
+      "developer": "Easybrain",
+      "icon": "https://play-lh.googleusercontent.com/jeI55qFK3IjtLyt6okMfh0fN2QoG8FzXGex6aavr3ccN-7R-4EsQ2tY7DRIkGDOFZDDb3duMmqWgqWSbxT03cKE",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.easybrain.ludo.board.games&hl=ja&gl=jp"
+    },
+    {
+      "rank": 25,
+      "title": "ちび人形 : アバター 作成 & 着せ替え ゲーム",
+      "app_id": "com.animedressupgames.chibi",
+      "bundle_id": "com.animedressupgames.chibi",
+      "developer": "Anime Dress Up Games",
+      "icon": "https://play-lh.googleusercontent.com/ymWCLYxb7AvY5uOh5p01J2vgSIIH8EgRkfRLdYMVOQvhA0aOr4DTjI-kXLvNQRl50xfNC9NOpeJ532SLOSy-Hw",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.animedressupgames.chibi&hl=ja&gl=jp"
+    },
+    {
+      "rank": 26,
       "title": "Kick the Buddy: ストレス発散ゲーム",
       "app_id": "com.playgendary.kickthebuddy",
       "bundle_id": "com.playgendary.kickthebuddy",
@@ -775,24 +765,34 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.playgendary.kickthebuddy&hl=ja&gl=jp"
     },
     {
-      "rank": 28,
-      "title": "Pokémon TCG Pocket",
-      "app_id": "jp.pokemon.pokemontcgp",
-      "bundle_id": "jp.pokemon.pokemontcgp",
-      "developer": "The Pokémon Company",
-      "icon": "https://play-lh.googleusercontent.com/p_05nasYCOpKzbj4n-j6qFrWRu5mb4oBFiulf9kc-SdLssRKbIqIt8u-XkI2R07vfHh0KE_Vr4L8R0l7c3JTWw",
+      "rank": 27,
+      "title": "Fate/Grand Order",
+      "app_id": "com.aniplex.fategrandorder",
+      "bundle_id": "com.aniplex.fategrandorder",
+      "developer": "Aniplex Inc.",
+      "icon": "https://play-lh.googleusercontent.com/pTlA4kXv97Yo6rfV408vK6PNbcYQ667FeOdtzZm8mFnWkp_hB4yVhFDNNwRNX14icPefOY2SGlEiXMR4uAhU-uE",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=jp.pokemon.pokemontcgp&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.aniplex.fategrandorder&hl=ja&gl=jp"
+    },
+    {
+      "rank": 28,
+      "title": "MARVEL SNAP (マーベル・スナップ)",
+      "app_id": "com.nvsgames.snap",
+      "bundle_id": "com.nvsgames.snap",
+      "developer": "Second Dinner",
+      "icon": "https://play-lh.googleusercontent.com/mvTNdrsMzaeieEWzy_ts9QnXlSi7SoAIBvJhpP1v-L7uOVwYPXTKI178--ffV1MPtZT6YWYiVQ7rAJz161-RGg",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.nvsgames.snap&hl=ja&gl=jp"
     },
     {
       "rank": 29,
-      "title": "Tank-a-Boom",
-      "app_id": "net.boomgame",
-      "bundle_id": "net.boomgame",
-      "developer": "Wargaming Group",
-      "icon": "https://play-lh.googleusercontent.com/TUtkLVJ6xfVOsOjvYZS3ck5ggX4Y8Ymqi3s0seh3jwaDomBeC47VshwZlYefKs9-aRk85_Sg3GmtstF8LgPdWx4",
+      "title": "Mia World: ミアの世界 - 子供の夢ドレスアッ",
+      "app_id": "com.miaworld.life.avatar.doll.dressup.design.makeover",
+      "bundle_id": "com.miaworld.life.avatar.doll.dressup.design.makeover",
+      "developer": "31 Dress up Games",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZNJ7GPWIc-lwkCdm1qP2a6WePcrHJRmIgd84UB5nuXjKfk7Ww1sCanEdQckZLFLKP1vWiBBM6ym8UnZId-VeDMANBM7I43",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=net.boomgame&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.miaworld.life.avatar.doll.dressup.design.makeover&hl=ja&gl=jp"
     },
     {
       "rank": 30,
