@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T08:43:54.229652+09:00",
-  "updated_at_display": "2026-12-22 08:43 JST",
+  "updated_at": "2026-12-22T09:44:01.786759+09:00",
+  "updated_at_display": "2026-12-22 09:44 JST",
   "ios": [
     {
       "rank": 1,
@@ -706,16 +706,6 @@
     },
     {
       "rank": 21,
-      "title": "原神",
-      "app_id": "com.miHoYo.GenshinImpact",
-      "bundle_id": "com.miHoYo.GenshinImpact",
-      "developer": "COGNOSPHERE PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/YQqyKaXX-63krqsfIzUEJWUWLINxcb5tbS6QVySdxbS7eZV7YB2dUjUvX27xA0TIGtfxQ5v-tQjwlT5tTB-O",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=ja&gl=jp"
-    },
-    {
-      "rank": 22,
       "title": "エバーテイル",
       "app_id": "com.zigzagame.evertale",
       "bundle_id": "com.zigzagame.evertale",
@@ -725,7 +715,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.zigzagame.evertale&hl=ja&gl=jp"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "title": "Ludo Go! - ルドーボードゲーム",
       "app_id": "com.easybrain.ludo.board.games",
       "bundle_id": "com.easybrain.ludo.board.games",
@@ -733,6 +723,16 @@
       "icon": "https://play-lh.googleusercontent.com/jeI55qFK3IjtLyt6okMfh0fN2QoG8FzXGex6aavr3ccN-7R-4EsQ2tY7DRIkGDOFZDDb3duMmqWgqWSbxT03cKE",
       "platform": "android",
       "store_url": "https://play.google.com/store/apps/details?id=com.easybrain.ludo.board.games&hl=ja&gl=jp"
+    },
+    {
+      "rank": 23,
+      "title": "原神",
+      "app_id": "com.miHoYo.GenshinImpact",
+      "bundle_id": "com.miHoYo.GenshinImpact",
+      "developer": "COGNOSPHERE PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/YQqyKaXX-63krqsfIzUEJWUWLINxcb5tbS6QVySdxbS7eZV7YB2dUjUvX27xA0TIGtfxQ5v-tQjwlT5tTB-O",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=ja&gl=jp"
     },
     {
       "rank": 24,
@@ -746,16 +746,6 @@
     },
     {
       "rank": 25,
-      "title": "Roblox (ロブロックス)",
-      "app_id": "com.roblox.client",
-      "bundle_id": "com.roblox.client",
-      "developer": "Roblox Corporation",
-      "icon": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=ja&gl=jp"
-    },
-    {
-      "rank": 26,
       "title": "魔法のタイルズ3 - ピアノ曲 & ゲーム",
       "app_id": "com.youmusic.magictiles",
       "bundle_id": "com.youmusic.magictiles",
@@ -765,34 +755,44 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.youmusic.magictiles&hl=ja&gl=jp"
     },
     {
-      "rank": 27,
-      "title": "ディズニー ツイステッドワンダーランド",
-      "app_id": "com.aniplex.twst.jp",
-      "bundle_id": "com.aniplex.twst.jp",
-      "developer": "Aniplex Inc.",
-      "icon": "https://play-lh.googleusercontent.com/MWl3p8AK5JePFPbozr-mbGUNYqBTupUJTUg5QBalXhkXUlNaaRxoFC9_3fthp0aPUTSQgaRFLTPYWJgLGRAk7Ro",
+      "rank": 26,
+      "title": "Roblox (ロブロックス)",
+      "app_id": "com.roblox.client",
+      "bundle_id": "com.roblox.client",
+      "developer": "Roblox Corporation",
+      "icon": "https://play-lh.googleusercontent.com/QqZj22aXblAyYDxLQw-Gg0ycW0QkKhrDnwqgERZU9BMRXZnMlgXfq-94sikG5mEpt_I0lzZxcUzfLblmQgwYzUE",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.aniplex.twst.jp&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=ja&gl=jp"
+    },
+    {
+      "rank": 27,
+      "title": "Kick the Buddy: ストレス発散ゲーム",
+      "app_id": "com.playgendary.kickthebuddy",
+      "bundle_id": "com.playgendary.kickthebuddy",
+      "developer": "Playgendary Limited",
+      "icon": "https://play-lh.googleusercontent.com/GXhlshcE4xs4TBriwgzZtF1lMsRAcnbvC1HvDYxa9aRzaJBicf81e69X1TIUYCuc0sRSajWbvyGn1K3D1tbX7_0",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.playgendary.kickthebuddy&hl=ja&gl=jp"
     },
     {
       "rank": 28,
-      "title": "ザ・スパイク・クロス",
-      "app_id": "com.daerisoft.thespikerm",
-      "bundle_id": "com.daerisoft.thespikerm",
-      "developer": "SUNCYAN",
-      "icon": "https://play-lh.googleusercontent.com/-UpWtpXqM7_e9QOjDbiEENhCpF6YUn1J1DiKizDReSX87PmdtOLF2fPQn7Z9yzMvRXS4eELH4tJX5bK-HGg5l1Y",
+      "title": "Pokémon TCG Pocket",
+      "app_id": "jp.pokemon.pokemontcgp",
+      "bundle_id": "jp.pokemon.pokemontcgp",
+      "developer": "The Pokémon Company",
+      "icon": "https://play-lh.googleusercontent.com/p_05nasYCOpKzbj4n-j6qFrWRu5mb4oBFiulf9kc-SdLssRKbIqIt8u-XkI2R07vfHh0KE_Vr4L8R0l7c3JTWw",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.daerisoft.thespikerm&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=jp.pokemon.pokemontcgp&hl=ja&gl=jp"
     },
     {
       "rank": 29,
-      "title": "FIFA Rivals - サッカーゲーム",
-      "app_id": "com.mythical.fifa",
-      "bundle_id": "com.mythical.fifa",
-      "developer": "Mythical Games",
-      "icon": "https://play-lh.googleusercontent.com/P_Tn6vikQypsCMPHtUt3Aogj8XornUQYSJBlrZvnDQnojD0wU8YPBCVg_s6SqDjgzKKzwrteWTMNZPOxRsAFwA",
+      "title": "Tank-a-Boom",
+      "app_id": "net.boomgame",
+      "bundle_id": "net.boomgame",
+      "developer": "Wargaming Group",
+      "icon": "https://play-lh.googleusercontent.com/TUtkLVJ6xfVOsOjvYZS3ck5ggX4Y8Ymqi3s0seh3jwaDomBeC47VshwZlYefKs9-aRk85_Sg3GmtstF8LgPdWx4",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.mythical.fifa&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=net.boomgame&hl=ja&gl=jp"
     },
     {
       "rank": 30,
@@ -976,33 +976,33 @@
     },
     {
       "rank": 48,
-      "title": "ONE PIECE バウンティラッシュ - アクションゲーム",
-      "app_id": "com.bandainamcoent.opbrjp",
-      "bundle_id": "com.bandainamcoent.opbrjp",
-      "developer": "Bandai Namco Entertainment Inc.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZwMwWqfeUnxZlSvK_L6MRddF6xA2FV6E3gy21yq5C7kyg7kyPaEIXCJS0ARxTP2jTGn7gKNfSj-pXCQADiDlR3SvfmTJQ",
+      "title": "モンスターストライク",
+      "app_id": "jp.co.mixi.monsterstrike",
+      "bundle_id": "jp.co.mixi.monsterstrike",
+      "developer": "XFLAG, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/ymrd9gr1V3uQFKFWUtjRq6gxqrzV4FbCH6iIms84LUF1iVTwfzfZzrBWtZVY1UFoPe3cIxmjmow6NOr73OZv3Q",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.opbrjp&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=jp.co.mixi.monsterstrike&hl=ja&gl=jp"
     },
     {
       "rank": 49,
-      "title": "eFootball™",
-      "app_id": "jp.konami.pesam",
-      "bundle_id": "jp.konami.pesam",
-      "developer": "KONAMI",
-      "icon": "https://play-lh.googleusercontent.com/jn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ",
+      "title": "ネジマッチ: Screw Sort 3D ネジパズル ボルト",
+      "app_id": "screw.puzzle.match3.brain.puzz",
+      "bundle_id": "screw.puzzle.match3.brain.puzz",
+      "developer": "Astrasen Global",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYRLRYw2Y1z1Tpnlw7r9aNow-0KQ6h6TBeJFumEmhLSXbkAwKQkE0Cgth4WqphkQFrEGObfESmxtWqfGrXz8frp-A771jQ",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=jp.konami.pesam&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=screw.puzzle.match3.brain.puzz&hl=ja&gl=jp"
     },
     {
       "rank": 50,
-      "title": "Pokémon GO",
-      "app_id": "com.nianticlabs.pokemongo",
-      "bundle_id": "com.nianticlabs.pokemongo",
-      "developer": "Scopely Explore, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha52voW5L6gOvpBj6Ab_CAa_Z7rmRJ7deony0livs4LBmWbOInhTwkj69Mbsq0puv5lYWnwE-RqBuEQ3XaxSwZArJqE0kc",
+      "title": "Fate/Grand Order",
+      "app_id": "com.aniplex.fategrandorder",
+      "bundle_id": "com.aniplex.fategrandorder",
+      "developer": "Aniplex Inc.",
+      "icon": "https://play-lh.googleusercontent.com/pTlA4kXv97Yo6rfV408vK6PNbcYQ667FeOdtzZm8mFnWkp_hB4yVhFDNNwRNX14icPefOY2SGlEiXMR4uAhU-uE",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.aniplex.fategrandorder&hl=ja&gl=jp"
     }
   ],
   "meta": {
