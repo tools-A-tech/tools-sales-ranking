@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T13:43:54.961563+09:00",
-  "updated_at_display": "2026-12-24 13:43 JST",
+  "updated_at": "2026-12-24T14:43:54.727854+09:00",
+  "updated_at_display": "2026-12-24 14:43 JST",
   "ios": [
     {
       "rank": 1,
@@ -716,16 +716,6 @@
     },
     {
       "rank": 22,
-      "title": "魔法のタイルズ3 - ピアノ曲 & ゲーム",
-      "app_id": "com.youmusic.magictiles",
-      "bundle_id": "com.youmusic.magictiles",
-      "developer": "AMANOTES PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/SZZDDew5eKjkNs8TnY0LE6Cnp432EyGw17pdLgqLCqzSdq8Zhtesis70Wty27032ZBvt2tJDeVRIwxcUSOTbatE",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.youmusic.magictiles&hl=ja&gl=jp"
-    },
-    {
-      "rank": 23,
       "title": "プロテニス対戦：マルチプレイヤーゲーム",
       "app_id": "com.tfgco.games.sports.free.tennis.clash",
       "bundle_id": "com.tfgco.games.sports.free.tennis.clash",
@@ -733,6 +723,16 @@
       "icon": "https://play-lh.googleusercontent.com/b3yRWP2AEJEKVLUxbL7FIW-bzmI9Nnw3I0CGFehV2VMLoacEzFpRwbYzNOxsvk4gTRdMRj90GPuDZ6nEczSR",
       "platform": "android",
       "store_url": "https://play.google.com/store/apps/details?id=com.tfgco.games.sports.free.tennis.clash&hl=ja&gl=jp"
+    },
+    {
+      "rank": 23,
+      "title": "Pokémon TCG Pocket",
+      "app_id": "jp.pokemon.pokemontcgp",
+      "bundle_id": "jp.pokemon.pokemontcgp",
+      "developer": "The Pokémon Company",
+      "icon": "https://play-lh.googleusercontent.com/p_05nasYCOpKzbj4n-j6qFrWRu5mb4oBFiulf9kc-SdLssRKbIqIt8u-XkI2R07vfHh0KE_Vr4L8R0l7c3JTWw",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=jp.pokemon.pokemontcgp&hl=ja&gl=jp"
     },
     {
       "rank": 24,
@@ -986,16 +986,6 @@
     },
     {
       "rank": 49,
-      "title": "キングショット",
-      "app_id": "com.run.tower.defense",
-      "bundle_id": "com.run.tower.defense",
-      "developer": "Century Games PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbUP-i0I3W9IBFOrLTfgXjPR5PTia8UeLJVXL5NAxWiQe0Ue4ZzTPdOB9pi-_Cn6hkzycGvWUp-x4MYQxT4Yp_-m4z7rlQ",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.run.tower.defense&hl=ja&gl=jp"
-    },
-    {
-      "rank": 50,
       "title": "Disney Solitaire ディズニー ソリティア",
       "app_id": "com.superplaystudios.disneysolitairedreams",
       "bundle_id": "com.superplaystudios.disneysolitairedreams",
@@ -1003,6 +993,16 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbNV5_ZF9nailam7SYYvy6MLRv7YMhWGnDcTlAWaO9bBcwx1qylw7toEt7mUhpQrNKuYjcaNp3uyU7WUOiCSZYJdgHyjHvh",
       "platform": "android",
       "store_url": "https://play.google.com/store/apps/details?id=com.superplaystudios.disneysolitairedreams&hl=ja&gl=jp"
+    },
+    {
+      "rank": 50,
+      "title": "フードスター（Foodstars）:マージ & クック",
+      "app_id": "com.merge.game.foodstars",
+      "bundle_id": "com.merge.game.foodstars",
+      "developer": "Happibits Game",
+      "icon": "https://play-lh.googleusercontent.com/Im8ZgA8vxRQwoc0PdmVjkPEPpU115CAsXfXuYc830Px6r4O7N-g2xY-7xM40CpIdz4oJKQRQY94uKGvHOpRj-o0",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.merge.game.foodstars&hl=ja&gl=jp"
     }
   ],
   "meta": {
