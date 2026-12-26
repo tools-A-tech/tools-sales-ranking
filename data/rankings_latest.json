@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T04:43:55.794748+09:00",
-  "updated_at_display": "2026-12-27 04:43 JST",
+  "updated_at": "2026-12-27T05:43:55.433116+09:00",
+  "updated_at_display": "2026-12-27 05:43 JST",
   "ios": [
     {
       "rank": 1,
@@ -746,26 +746,6 @@
     },
     {
       "rank": 25,
-      "title": "ブロッククラフト3D (Block Craft)：建設ゲーム",
-      "app_id": "com.fungames.blockcraft",
-      "bundle_id": "com.fungames.blockcraft",
-      "developer": "Wildlife Studios",
-      "icon": "https://play-lh.googleusercontent.com/cW5-ehIemeFEMYScpxS_tUf9aSmvxcT3Yo-a2-_CisAuSf1XzGY0DvbktsKkNFUNn9twLAJgzmXvsgdr4MqCXw",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.fungames.blockcraft&hl=ja&gl=jp"
-    },
-    {
-      "rank": 26,
-      "title": "Mia World: ミアの世界 - 子供の夢ドレスアッ",
-      "app_id": "com.miaworld.life.avatar.doll.dressup.design.makeover",
-      "bundle_id": "com.miaworld.life.avatar.doll.dressup.design.makeover",
-      "developer": "31 Dress up Games",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZNJ7GPWIc-lwkCdm1qP2a6WePcrHJRmIgd84UB5nuXjKfk7Ww1sCanEdQckZLFLKP1vWiBBM6ym8UnZId-VeDMANBM7I43",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.miaworld.life.avatar.doll.dressup.design.makeover&hl=ja&gl=jp"
-    },
-    {
-      "rank": 27,
       "title": "Minecraft: クラフト、創造、サバイバル​",
       "app_id": "com.mojang.minecraftpe",
       "bundle_id": "com.mojang.minecraftpe",
@@ -775,27 +755,37 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=ja&gl=jp"
     },
     {
-      "rank": 28,
-      "title": "Kick the Buddy: ストレス発散ゲーム",
-      "app_id": "com.playgendary.kickthebuddy",
-      "bundle_id": "com.playgendary.kickthebuddy",
-      "developer": "Playgendary Limited",
-      "icon": "https://play-lh.googleusercontent.com/GXhlshcE4xs4TBriwgzZtF1lMsRAcnbvC1HvDYxa9aRzaJBicf81e69X1TIUYCuc0sRSajWbvyGn1K3D1tbX7_0",
+      "rank": 26,
+      "title": "チェス - オフライン対応のボードゲーム",
+      "app_id": "com.gamovation.chessclubpilot",
+      "bundle_id": "com.gamovation.chessclubpilot",
+      "developer": "GamoVation",
+      "icon": "https://play-lh.googleusercontent.com/ZBdqAfdZMNnMbw0XGoYgbPlkT70BwwxVl1LdsO_EWI7ouvly-5Jsh0QraHeSKvyVPunOuz6Gf1luiihQU7MA",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.playgendary.kickthebuddy&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.gamovation.chessclubpilot&hl=ja&gl=jp"
+    },
+    {
+      "rank": 27,
+      "title": "スーパーマーケット",
+      "app_id": "com.bubadu.supermarket",
+      "bundle_id": "com.bubadu.supermarket",
+      "developer": "FM by Bubadu",
+      "icon": "https://play-lh.googleusercontent.com/shyj7ZzxMLPoCbhdvh5nKbJeGAoPTDbtfI_qYB5xXYKx-8pycLPQQuGQBtozF1OSf30Mi7TNTebvrjftK_WLyQ",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.bubadu.supermarket&hl=ja&gl=jp"
+    },
+    {
+      "rank": 28,
+      "title": "トリプルファンタジ Premium",
+      "app_id": "com.Gameplete.CardFantasyPremium",
+      "bundle_id": "com.Gameplete.CardFantasyPremium",
+      "developer": "Jamnamu",
+      "icon": "https://play-lh.googleusercontent.com/_seZ8W4TNzWjIiF1efQrgBwbWJ5pdQKQmByRY0jPqwBcfwVm0F5kfDV8mKRcG0HDqMUv5CT2aJ3g2f5kI9yFmvY",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.Gameplete.CardFantasyPremium&hl=ja&gl=jp"
     },
     {
       "rank": 29,
-      "title": "Kick the Buddy: Second Kick",
-      "app_id": "com.playgendary.ktbremaster",
-      "bundle_id": "com.playgendary.ktbremaster",
-      "developer": "Playgendary Limited",
-      "icon": "https://play-lh.googleusercontent.com/YJUlqTBwu3YTbeJVffWIEAezO3eghfynOLYRtnMv7rgIzTI6JVgxUmsKxxgmhokdhDArZsL9HmGPtIo-D3kqSg",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.playgendary.ktbremaster&hl=ja&gl=jp"
-    },
-    {
-      "rank": 30,
       "title": "Tiny Bookshop",
       "app_id": "com.neoludic.tbs",
       "bundle_id": "com.neoludic.tbs",
@@ -805,7 +795,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.neoludic.tbs&hl=ja&gl=jp"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "title": "Smash Hit",
       "app_id": "com.mediocre.smashhit",
       "bundle_id": "com.mediocre.smashhit",
@@ -815,7 +805,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.mediocre.smashhit&hl=ja&gl=jp"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "title": "The White Door / ホワイトドア",
       "app_id": "air.com.RustyLake.WhiteDoor",
       "bundle_id": "air.com.RustyLake.WhiteDoor",
@@ -825,7 +815,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=air.com.RustyLake.WhiteDoor&hl=ja&gl=jp"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "title": "orange",
       "app_id": "air.com.bartbonte.orange",
       "bundle_id": "air.com.bartbonte.orange",
@@ -835,7 +825,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=air.com.bartbonte.orange&hl=ja&gl=jp"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "title": "Machinarium （マシナリウム）",
       "app_id": "air.net.machinarium.Machinarium.GP",
       "bundle_id": "air.net.machinarium.Machinarium.GP",
@@ -845,7 +835,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=air.net.machinarium.Machinarium.GP&hl=ja&gl=jp"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "title": "Samorost 3 (サモロスト3)",
       "app_id": "amanita_design.samorost3.GP",
       "bundle_id": "amanita_design.samorost3.GP",
@@ -855,7 +845,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=amanita_design.samorost3.GP&hl=ja&gl=jp"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "title": "Bird Alone",
       "app_id": "com.GeorgeBatchelor.BirdAlone",
       "bundle_id": "com.GeorgeBatchelor.BirdAlone",
@@ -865,7 +855,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.GeorgeBatchelor.BirdAlone&hl=ja&gl=jp"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "title": "G30 - 記憶の迷路",
       "app_id": "com.IvanKovalov.G30Android",
       "bundle_id": "com.IvanKovalov.G30Android",
@@ -875,7 +865,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.IvanKovalov.G30Android&hl=ja&gl=jp"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "title": "Prune",
       "app_id": "com.Polyculture.Prune",
       "bundle_id": "com.Polyculture.Prune",
@@ -885,7 +875,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.Polyculture.Prune&hl=ja&gl=jp"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "title": "The Past Within",
       "app_id": "com.RustyLake.ThePastWithin",
       "bundle_id": "com.RustyLake.ThePastWithin",
@@ -895,7 +885,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.RustyLake.ThePastWithin&hl=ja&gl=jp"
     },
     {
-      "rank": 40,
+      "rank": 39,
       "title": "Please, Touch The Artwork",
       "app_id": "com.StudioWaterzooi.PleaseTouchTheArtwork",
       "bundle_id": "com.StudioWaterzooi.PleaseTouchTheArtwork",
@@ -905,7 +895,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.StudioWaterzooi.PleaseTouchTheArtwork&hl=ja&gl=jp"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "title": "Hidden Folks",
       "app_id": "com.adriaandejongh.hiddenfolks",
       "bundle_id": "com.adriaandejongh.hiddenfolks",
@@ -915,7 +905,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.adriaandejongh.hiddenfolks&hl=ja&gl=jp"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "title": "République",
       "app_id": "com.camouflaj.republique",
       "bundle_id": "com.camouflaj.republique",
@@ -925,7 +915,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.camouflaj.republique&hl=ja&gl=jp"
     },
     {
-      "rank": 43,
+      "rank": 42,
       "title": "AZNANA",
       "app_id": "com.caracolu.aznana",
       "bundle_id": "com.caracolu.aznana",
@@ -935,7 +925,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.caracolu.aznana&hl=ja&gl=jp"
     },
     {
-      "rank": 44,
+      "rank": 43,
       "title": "ドレッドロックのダンジョン",
       "app_id": "com.goongames.DungeonsofDreadrock",
       "bundle_id": "com.goongames.DungeonsofDreadrock",
@@ -945,7 +935,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.goongames.DungeonsofDreadrock&hl=ja&gl=jp"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "title": "エンドリング - エクスティンクション イズ フォーエバー",
       "app_id": "com.hg.endling",
       "bundle_id": "com.hg.endling",
@@ -955,7 +945,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.hg.endling&hl=ja&gl=jp"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "title": "レオズ・フォーチュン",
       "app_id": "com.leosfortune",
       "bundle_id": "com.leosfortune",
@@ -965,7 +955,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.leosfortune&hl=ja&gl=jp"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "title": "Ordia",
       "app_id": "com.lojugames.android.Ordia",
       "bundle_id": "com.lojugames.android.Ordia",
@@ -975,34 +965,44 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.lojugames.android.Ordia&hl=ja&gl=jp"
     },
     {
-      "rank": 48,
-      "title": "マージクッキング テーマレストラン",
-      "app_id": "com.merge.cooking.theme.restaurant.food",
-      "bundle_id": "com.merge.cooking.theme.restaurant.food",
-      "developer": "Happibits Game",
-      "icon": "https://play-lh.googleusercontent.com/zjnfmMcAvvuorHxErsU4Hw86cEiHaeyu8YjURhpKCE1EXIHI4dL3pbpyC98-3dbmtFPB5Z6dIZ9cofjGrgDD6g",
+      "rank": 47,
+      "title": "桃源暗鬼 Crimson Inferno",
+      "app_id": "com.com2us.tougenanki.android.google.global.normal",
+      "bundle_id": "com.com2us.tougenanki.android.google.global.normal",
+      "developer": "Com2uS",
+      "icon": "https://play-lh.googleusercontent.com/mxZopTIp_kzRe8WQFIc5M_d15m0ickWz8iC1SUlCeM8ceoxyODloY0jTB7KtTpVNOs0N-FZPu2NaMEaHjWXT1g",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.merge.cooking.theme.restaurant.food&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal&hl=ja&gl=jp"
+    },
+    {
+      "rank": 48,
+      "title": "白銀の城",
+      "app_id": "com.elementagames.silverpalace.google",
+      "bundle_id": "com.elementagames.silverpalace.google",
+      "developer": "Elementa Games",
+      "icon": "https://play-lh.googleusercontent.com/MtgEUppacG78tdQOmd8BfkKCNmK0XsMjO1BNU-cD4hfbbBU1vnfK0Iqieblr8n6eHoG4Ipmls4pUrL1_rQFxYw",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=ja&gl=jp"
     },
     {
       "rank": 49,
-      "title": "Mob Control",
-      "app_id": "com.vincentb.MobControl",
-      "bundle_id": "com.vincentb.MobControl",
-      "developer": "VOODOO",
-      "icon": "https://play-lh.googleusercontent.com/nJoghcUfRMRF4PJbdTKwz_3Y5ESi8fZUyFc9TcQ5yjhlXaT6U_c852ESmXqpRyGbSO1PeYDyO8l90i0kq4N4Rg",
+      "title": "クイズアクションRPG ウィズジェネレーション",
+      "app_id": "jp.colopl.qawiz",
+      "bundle_id": "jp.colopl.qawiz",
+      "developer": "COLOPL, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/PDaP9omhreRdx36zOYs6BlD_aQqYcWfcM119f5ZvvHDT0egxIDP0d1c9gya-gk5_ly6jWfhkiqjjcxZGuutLrGo",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.vincentb.MobControl&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=jp.colopl.qawiz&hl=ja&gl=jp"
     },
     {
       "rank": 50,
-      "title": "サッカースーパースター(Soccer Superstar)",
-      "app_id": "com.soccer.score.star",
-      "bundle_id": "com.soccer.score.star",
-      "developer": "Real Freestyle Soccer",
-      "icon": "https://play-lh.googleusercontent.com/MdoTVASukr_V4kJr04Q8VyQa9VXk7IUKZszDVBWgA1GUrwOXlrH0cIjQnVIvklg-jjYUXdxEwZCxtLl6hn25",
+      "title": "三國志 戦棋版",
+      "app_id": "com.qookkagames.sgzzqb.gp.jp",
+      "bundle_id": "com.qookkagames.sgzzqb.gp.jp",
+      "developer": "QOOKKA GAMES",
+      "icon": "https://play-lh.googleusercontent.com/_B7GlgcDxkuBuNbZoFEfmJcbwq8y7bn-xAojS9VJhu0hU3ma9kMMWNLN_CLqr6VTAjQk7A4ilgoOAZOutN55",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.soccer.score.star&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.qookkagames.sgzzqb.gp.jp&hl=ja&gl=jp"
     }
   ],
   "meta": {
