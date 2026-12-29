@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T08:43:54.367547+09:00",
-  "updated_at_display": "2026-12-29 08:43 JST",
+  "updated_at": "2026-12-29T09:43:55.523932+09:00",
+  "updated_at_display": "2026-12-29 09:43 JST",
   "ios": [
     {
       "rank": 1,
@@ -646,16 +646,6 @@
     },
     {
       "rank": 15,
-      "title": "ファミリーファームの冒険®",
-      "app_id": "com.farmadventure.global",
-      "bundle_id": "com.farmadventure.global",
-      "developer": "Century Games PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/B1yuzozlebZIRgXPlRjgLcu7tpK4zOZ3Agny0-v4sXDikRzQ5DH8Wgg8cCkg2d5hoivnQkh4baDFk4iZRM_9RH8",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.farmadventure.global&hl=ja&gl=jp"
-    },
-    {
-      "rank": 16,
       "title": "アスファルト:Legends",
       "app_id": "com.gameloft.android.ANMP.GloftA9HM",
       "bundle_id": "com.gameloft.android.ANMP.GloftA9HM",
@@ -663,6 +653,16 @@
       "icon": "https://play-lh.googleusercontent.com/53ngsanoIl6vcppIwZD2LGMcjT9j5beVN_GakLncwrIr7WjTXYs6lnaSef-zlKmWr2NaaoSmMs1qQjtyXgLnSiw",
       "platform": "android",
       "store_url": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM&hl=ja&gl=jp"
+    },
+    {
+      "rank": 16,
+      "title": "ファミリーファームの冒険®",
+      "app_id": "com.farmadventure.global",
+      "bundle_id": "com.farmadventure.global",
+      "developer": "Century Games PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/B1yuzozlebZIRgXPlRjgLcu7tpK4zOZ3Agny0-v4sXDikRzQ5DH8Wgg8cCkg2d5hoivnQkh4baDFk4iZRM_9RH8",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.farmadventure.global&hl=ja&gl=jp"
     },
     {
       "rank": 17,
@@ -696,26 +696,16 @@
     },
     {
       "rank": 20,
-      "title": "Lotsa Slots -ポーカー、カジノ、スロット〜ゲーム",
-      "app_id": "com.diamondlife.slots.vegas.free",
-      "bundle_id": "com.diamondlife.slots.vegas.free",
-      "developer": "SpinX Games Limited",
-      "icon": "https://play-lh.googleusercontent.com/yZfw-YYkaOFAU5Xi068IiHK6aBpI-1i-Z1F1nfQqj646jTK-Qt9bM_hcTtFhXWZ17EMxdwNUZ8h6ZNtW6sEfbA",
+      "title": "クッキーラン：キングダム",
+      "app_id": "com.devsisters.ck",
+      "bundle_id": "com.devsisters.ck",
+      "developer": "Devsisters Corporation",
+      "icon": "https://play-lh.googleusercontent.com/J1zzZf_Clyg51sikuBbfTMD_sGVK64Ki5vyVtn3MmkUUzQ-AxKWq2-WuVDnpkrpai6Icun3wXspttadNAxy4djI",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.diamondlife.slots.vegas.free&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.devsisters.ck&hl=ja&gl=jp"
     },
     {
       "rank": 21,
-      "title": "魔法のタイルズ3 - ピアノ曲 & ゲーム",
-      "app_id": "com.youmusic.magictiles",
-      "bundle_id": "com.youmusic.magictiles",
-      "developer": "AMANOTES PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/SZZDDew5eKjkNs8TnY0LE6Cnp432EyGw17pdLgqLCqzSdq8Zhtesis70Wty27032ZBvt2tJDeVRIwxcUSOTbatE",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.youmusic.magictiles&hl=ja&gl=jp"
-    },
-    {
-      "rank": 22,
       "title": "マーベル・フューチャーファイト",
       "app_id": "com.netmarble.mherosgb",
       "bundle_id": "com.netmarble.mherosgb",
@@ -725,34 +715,44 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.netmarble.mherosgb&hl=ja&gl=jp"
     },
     {
-      "rank": 23,
-      "title": "ウマ娘 プリティーダービー",
-      "app_id": "jp.co.cygames.umamusume",
-      "bundle_id": "jp.co.cygames.umamusume",
-      "developer": "Cygames, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/kpMAHoFE7T_ccji5-P1I6njm7tufDzFHFPTPUDstve1L1_3hKHU29_bu8kZASVSiGOnIpqyG4CmAcib7Kzh8Vg",
+      "rank": 22,
+      "title": "魔法のタイルズ3 - ピアノ曲 & ゲーム",
+      "app_id": "com.youmusic.magictiles",
+      "bundle_id": "com.youmusic.magictiles",
+      "developer": "AMANOTES PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/SZZDDew5eKjkNs8TnY0LE6Cnp432EyGw17pdLgqLCqzSdq8Zhtesis70Wty27032ZBvt2tJDeVRIwxcUSOTbatE",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=jp.co.cygames.umamusume&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.youmusic.magictiles&hl=ja&gl=jp"
+    },
+    {
+      "rank": 23,
+      "title": "ホッピングヘッド: 大絶叫",
+      "app_id": "com.lightdev.hoppingheads",
+      "bundle_id": "com.lightdev.hoppingheads",
+      "developer": "CASUAL AZUR GAMES",
+      "icon": "https://play-lh.googleusercontent.com/WY1S7AL-rcbXsj664GyusLJWmrTe0FJsghwQQSBuBFZ-ZvViu1L65vWjiwzw564_QHCoPPF8N-g3XnoznbYEFqw",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.lightdev.hoppingheads&hl=ja&gl=jp"
     },
     {
       "rank": 24,
-      "title": "セブンナイツ Re:BIRTH（セナリバ）",
-      "app_id": "com.netmarble.tskgb",
-      "bundle_id": "com.netmarble.tskgb",
-      "developer": "Netmarble",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbjFdomqVILBX35nN6Cs9qw-QsENHjx6cb8C8RBC17F_NASI04SZmc3v8RVAk0j504B1wQye5kJQpunB9AN4DY2dOtuzcI",
+      "title": "Butcher Hero：放置系アクションRPG",
+      "app_id": "com.multicastgames.butcher",
+      "bundle_id": "com.multicastgames.butcher",
+      "developer": "MULTICAST GAMES",
+      "icon": "https://play-lh.googleusercontent.com/M-UK0n-uJBVdk-DNQHbo1-3epaTzVjWeynD-sfo_lJ56i-zpOYVDF9vX78UPrfgfTI0AMiSzIiB_Z3hGoZtFlA",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.netmarble.tskgb&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.multicastgames.butcher&hl=ja&gl=jp"
     },
     {
       "rank": 25,
-      "title": "スタンブルガイズ (Stumble Guys)",
-      "app_id": "com.kitkagames.fallbuddies",
-      "bundle_id": "com.kitkagames.fallbuddies",
-      "developer": "Scopely",
-      "icon": "https://play-lh.googleusercontent.com/NW7_ezBVEWM3ovtvz57SrSNJw-n9C78cV8PSz2sjhp5eCmtBAawQ3CE3VR3Da9hESb8QQ1hhz2wEFg71y1rG",
+      "title": "Idle Office Tycoon-オフィスビルタイクーン",
+      "app_id": "com.warrior.officebuilding.gp",
+      "bundle_id": "com.warrior.officebuilding.gp",
+      "developer": "Warrior Game",
+      "icon": "https://play-lh.googleusercontent.com/59aLyH91-ZuYElzuTlLCqq0k2f4IC_x4lUCd3NgRtDAAMkdeuzPVYHCNlCBxNvAKI4GF0x_Lq-u-Ow0T9Vl3tQ",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.kitkagames.fallbuddies&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.warrior.officebuilding.gp&hl=ja&gl=jp"
     },
     {
       "rank": 26,
@@ -766,36 +766,46 @@
     },
     {
       "rank": 27,
-      "title": "Flex City: RP オンラインのオープンワールド",
-      "app_id": "com.jarvigames.viceonline",
-      "bundle_id": "com.jarvigames.viceonline",
-      "developer": "Jarvi Games Ltd",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYBsyLAjPWs0ZlIdR3kf2vJ8yb7boZbaCLpn0jEiAE7xSr_94a-cl9D-F4HaD97_PmtD-VHACnb2ZIoymQ8Gyl0QHBO3Ok",
+      "title": "スタンブルガイズ (Stumble Guys)",
+      "app_id": "com.kitkagames.fallbuddies",
+      "bundle_id": "com.kitkagames.fallbuddies",
+      "developer": "Scopely",
+      "icon": "https://play-lh.googleusercontent.com/NW7_ezBVEWM3ovtvz57SrSNJw-n9C78cV8PSz2sjhp5eCmtBAawQ3CE3VR3Da9hESb8QQ1hhz2wEFg71y1rG",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.jarvigames.viceonline&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.kitkagames.fallbuddies&hl=ja&gl=jp"
     },
     {
       "rank": 28,
-      "title": "Marvel オールスターバトル",
-      "app_id": "com.kabam.marvelbattle",
-      "bundle_id": "com.kabam.marvelbattle",
-      "developer": "Kabam Games, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/Qu9lyWmuzXotmEhWMckhfk4gUamTPNSjbcZGfrwE0N_qzltBKTyHdDqbcD9-HgRPD9vJCPrTQNOdAjKXZmZxKSY",
+      "title": "モンスターハンターアウトランダーズ",
+      "app_id": "com.tencent.mhadv",
+      "bundle_id": "com.tencent.mhadv",
+      "developer": "Level Infinite",
+      "icon": "https://play-lh.googleusercontent.com/B4uYewhDjtnfuwQShUr2EMiptP5GlTOFk6tlWtVMXucGz9GBWboePEzEVVHm_lM16BZLIpi9cRbhZikcrxjmQQ",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.kabam.marvelbattle&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.tencent.mhadv&hl=ja&gl=jp"
     },
     {
       "rank": 29,
-      "title": "バトルモン：楽しいバトルロワイアルゲーム (Zooba)",
-      "app_id": "com.wildlife.games.battle.royale.free.zooba",
-      "bundle_id": "com.wildlife.games.battle.royale.free.zooba",
-      "developer": "Wildlife Studios",
-      "icon": "https://play-lh.googleusercontent.com/l_a--pJdSAhHlfzYARavDr3zCFyx0bUkYtkLf2QdhGIFSbYhfg32wn3vONylf1F2vbolwc_yMtsYHFzH95vKNw",
+      "title": "マーシャとクマ の知育ゲーム",
+      "app_id": "com.edujoy.masha.games",
+      "bundle_id": "com.edujoy.masha.games",
+      "developer": "DTC Lab",
+      "icon": "https://play-lh.googleusercontent.com/QVE-CZiMisbhr9f0foNz5HyyLpn0I0_BzPquGdFo82tN_mKCInCM-8goxCNBxduG_RdDtlkWtD_ulNM0vW4087Q",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.wildlife.games.battle.royale.free.zooba&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.edujoy.masha.games&hl=ja&gl=jp"
     },
     {
       "rank": 30,
+      "title": "Roadside Empire: Idle Tycoon",
+      "app_id": "com.hybridparking.game",
+      "bundle_id": "com.hybridparking.game",
+      "developer": "Highcore Labs LLC",
+      "icon": "https://play-lh.googleusercontent.com/q-Q8NgMgWtKOFil2KoN_I6zqEix9zPDbIAEvkNjvCp7eeapt9vFk-1uUfuF3VAboV98puqWWeov-CboHXlh3",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.hybridparking.game&hl=ja&gl=jp"
+    },
+    {
+      "rank": 31,
       "title": "Tiny Bookshop",
       "app_id": "com.neoludic.tbs",
       "bundle_id": "com.neoludic.tbs",
@@ -805,7 +815,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.neoludic.tbs&hl=ja&gl=jp"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "title": "Smash Hit",
       "app_id": "com.mediocre.smashhit",
       "bundle_id": "com.mediocre.smashhit",
@@ -815,7 +825,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.mediocre.smashhit&hl=ja&gl=jp"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "title": "The White Door / ホワイトドア",
       "app_id": "air.com.RustyLake.WhiteDoor",
       "bundle_id": "air.com.RustyLake.WhiteDoor",
@@ -825,7 +835,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=air.com.RustyLake.WhiteDoor&hl=ja&gl=jp"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "title": "orange",
       "app_id": "air.com.bartbonte.orange",
       "bundle_id": "air.com.bartbonte.orange",
@@ -835,7 +845,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=air.com.bartbonte.orange&hl=ja&gl=jp"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "title": "Machinarium （マシナリウム）",
       "app_id": "air.net.machinarium.Machinarium.GP",
       "bundle_id": "air.net.machinarium.Machinarium.GP",
@@ -845,7 +855,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=air.net.machinarium.Machinarium.GP&hl=ja&gl=jp"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "title": "Samorost 3 (サモロスト3)",
       "app_id": "amanita_design.samorost3.GP",
       "bundle_id": "amanita_design.samorost3.GP",
@@ -855,7 +865,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=amanita_design.samorost3.GP&hl=ja&gl=jp"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "title": "Bird Alone",
       "app_id": "com.GeorgeBatchelor.BirdAlone",
       "bundle_id": "com.GeorgeBatchelor.BirdAlone",
@@ -865,7 +875,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.GeorgeBatchelor.BirdAlone&hl=ja&gl=jp"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "title": "G30 - 記憶の迷路",
       "app_id": "com.IvanKovalov.G30Android",
       "bundle_id": "com.IvanKovalov.G30Android",
@@ -875,7 +885,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.IvanKovalov.G30Android&hl=ja&gl=jp"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "title": "Prune",
       "app_id": "com.Polyculture.Prune",
       "bundle_id": "com.Polyculture.Prune",
@@ -885,7 +895,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.Polyculture.Prune&hl=ja&gl=jp"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "title": "The Past Within",
       "app_id": "com.RustyLake.ThePastWithin",
       "bundle_id": "com.RustyLake.ThePastWithin",
@@ -895,7 +905,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.RustyLake.ThePastWithin&hl=ja&gl=jp"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "title": "Please, Touch The Artwork",
       "app_id": "com.StudioWaterzooi.PleaseTouchTheArtwork",
       "bundle_id": "com.StudioWaterzooi.PleaseTouchTheArtwork",
@@ -905,7 +915,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.StudioWaterzooi.PleaseTouchTheArtwork&hl=ja&gl=jp"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "title": "Hidden Folks",
       "app_id": "com.adriaandejongh.hiddenfolks",
       "bundle_id": "com.adriaandejongh.hiddenfolks",
@@ -915,7 +925,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.adriaandejongh.hiddenfolks&hl=ja&gl=jp"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "title": "République",
       "app_id": "com.camouflaj.republique",
       "bundle_id": "com.camouflaj.republique",
@@ -925,7 +935,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.camouflaj.republique&hl=ja&gl=jp"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "title": "AZNANA",
       "app_id": "com.caracolu.aznana",
       "bundle_id": "com.caracolu.aznana",
@@ -935,7 +945,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.caracolu.aznana&hl=ja&gl=jp"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "title": "ドレッドロックのダンジョン",
       "app_id": "com.goongames.DungeonsofDreadrock",
       "bundle_id": "com.goongames.DungeonsofDreadrock",
@@ -945,7 +955,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.goongames.DungeonsofDreadrock&hl=ja&gl=jp"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "title": "エンドリング - エクスティンクション イズ フォーエバー",
       "app_id": "com.hg.endling",
       "bundle_id": "com.hg.endling",
@@ -955,7 +965,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.hg.endling&hl=ja&gl=jp"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "title": "レオズ・フォーチュン",
       "app_id": "com.leosfortune",
       "bundle_id": "com.leosfortune",
@@ -965,7 +975,7 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.leosfortune&hl=ja&gl=jp"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "title": "Ordia",
       "app_id": "com.lojugames.android.Ordia",
       "bundle_id": "com.lojugames.android.Ordia",
@@ -975,34 +985,24 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.lojugames.android.Ordia&hl=ja&gl=jp"
     },
     {
-      "rank": 48,
-      "title": "トゥーンブラスト (Toon Blast)",
-      "app_id": "net.peakgames.toonblast",
-      "bundle_id": "net.peakgames.toonblast",
-      "developer": "Peak",
-      "icon": "https://play-lh.googleusercontent.com/j3O3Pyk08XAv4iA4p-Irerfos8g-tLxQ3r42zlScMRsjjgnyQGeE1mqcH3aSY9wA2k6l8fBqpqEaIQfIG2gLLQ",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=net.peakgames.toonblast&hl=ja&gl=jp"
-    },
-    {
       "rank": 49,
-      "title": "ネジマッチ: Screw Sort 3D ネジパズル ボルト",
-      "app_id": "screw.puzzle.match3.brain.puzz",
-      "bundle_id": "screw.puzzle.match3.brain.puzz",
-      "developer": "Astrasen Global",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYRLRYw2Y1z1Tpnlw7r9aNow-0KQ6h6TBeJFumEmhLSXbkAwKQkE0Cgth4WqphkQFrEGObfESmxtWqfGrXz8frp-A771jQ",
+      "title": "プロ野球スピリッツA",
+      "app_id": "jp.konami.prospia",
+      "bundle_id": "jp.konami.prospia",
+      "developer": "KONAMI",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaorLpBe7gaOovM8rn99b76e4Z5cStZ8daZpKXT0GBnGlfL4bYIwlWShl452A6ZfQdNFcDAQC7zIEmoctzUpo8PUEIW7g",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=screw.puzzle.match3.brain.puzz&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=jp.konami.prospia&hl=ja&gl=jp"
     },
     {
       "rank": 50,
-      "title": "モンスターハンターアウトランダーズ",
-      "app_id": "com.tencent.mhadv",
-      "bundle_id": "com.tencent.mhadv",
-      "developer": "Level Infinite",
-      "icon": "https://play-lh.googleusercontent.com/B4uYewhDjtnfuwQShUr2EMiptP5GlTOFk6tlWtVMXucGz9GBWboePEzEVVHm_lM16BZLIpi9cRbhZikcrxjmQQ",
+      "title": "キングショット",
+      "app_id": "com.run.tower.defense",
+      "bundle_id": "com.run.tower.defense",
+      "developer": "Century Games PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbUP-i0I3W9IBFOrLTfgXjPR5PTia8UeLJVXL5NAxWiQe0Ue4ZzTPdOB9pi-_Cn6hkzycGvWUp-x4MYQxT4Yp_-m4z7rlQ",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.tencent.mhadv&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.run.tower.defense&hl=ja&gl=jp"
     }
   ],
   "meta": {
