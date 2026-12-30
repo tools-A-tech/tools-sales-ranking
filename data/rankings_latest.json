@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T17:05:41.494177+09:00",
-  "updated_at_display": "2026-12-30 17:05 JST",
+  "updated_at": "2026-12-30T18:05:40.455231+09:00",
+  "updated_at_display": "2026-12-30 18:05 JST",
   "ios": [
     {
       "rank": 1,
@@ -976,16 +976,6 @@
     },
     {
       "rank": 48,
-      "title": "プロ野球スピリッツA",
-      "app_id": "jp.konami.prospia",
-      "bundle_id": "jp.konami.prospia",
-      "developer": "KONAMI",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaorLpBe7gaOovM8rn99b76e4Z5cStZ8daZpKXT0GBnGlfL4bYIwlWShl452A6ZfQdNFcDAQC7zIEmoctzUpo8PUEIW7g",
-      "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=jp.konami.prospia&hl=ja&gl=jp"
-    },
-    {
-      "rank": 49,
       "title": "グルメ・ジャーニー",
       "app_id": "com.fatmerge.global",
       "bundle_id": "com.fatmerge.global",
@@ -995,14 +985,24 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.fatmerge.global&hl=ja&gl=jp"
     },
     {
-      "rank": 50,
-      "title": "麻雀ブラスト (Mahjong Blast)",
-      "app_id": "com.nebula.mahjongtile",
-      "bundle_id": "com.nebula.mahjongtile",
-      "developer": "Nebula  Studio",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_OeAG7BTEhlrLn14bkuXlNmJR-DMC2HtnyIJkwvMyyI6KDsdIphGZregidf_A3RXTcT7hy-t9vUl1_mOTZGEmrEx0kQ",
+      "rank": 49,
+      "title": "ロイヤルクッキング：料理ゲーム",
+      "app_id": "com.matryoshka.royal.cooking.kitchen.madness",
+      "bundle_id": "com.matryoshka.royal.cooking.kitchen.madness",
+      "developer": "Matryoshka",
+      "icon": "https://play-lh.googleusercontent.com/CmmDmcIQ2A-pl1vmjzpC3r_cTEOhctrHlmptW7T4tqnaX9ix8L242d8rstJGXxAMAyXcVIrDfMKcaQeaEJBg",
       "platform": "android",
-      "store_url": "https://play.google.com/store/apps/details?id=com.nebula.mahjongtile&hl=ja&gl=jp"
+      "store_url": "https://play.google.com/store/apps/details?id=com.matryoshka.royal.cooking.kitchen.madness&hl=ja&gl=jp"
+    },
+    {
+      "rank": 50,
+      "title": "マージクッキング テーマレストラン",
+      "app_id": "com.merge.cooking.theme.restaurant.food",
+      "bundle_id": "com.merge.cooking.theme.restaurant.food",
+      "developer": "Happibits Game",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbBEeoeoDhsJURuDpSo_0lGKovv-FScyOGyK9A6w7xTRR2rMEk_ATGIEG_aA9siA_QhpnvNEiJaJi1Clc3c6Yb33lpt9UU",
+      "platform": "android",
+      "store_url": "https://play.google.com/store/apps/details?id=com.merge.cooking.theme.restaurant.food&hl=ja&gl=jp"
     }
   ],
   "meta": {
